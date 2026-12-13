@@ -1,0 +1,126 @@
+/* DoctorClinicWebsite Global Base & Multi-Theme Design System */
+
+:root {
+  --brand-primary: #0284c7;
+  --brand-primary-dark: #0369a1;
+  --brand-accent: #38bdf8;
+  --brand-bg: #f8fafc;
+  --brand-surface: #ffffff;
+  --brand-text: #0f172a;
+  --brand-muted: #64748b;
+  --brand-radius: 14px;
+  --font-body: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--brand-text);
+  background-color: var(--brand-bg);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* ============================================================================
+   THEME 1: MODERN MEDICAL (White & Medical Blue)
+   ============================================================================ */
+.theme-ModernMedical {
+  --brand-primary: #0284c7;
+  --brand-primary-dark: #0369a1;
+  --brand-accent: #e0f2fe;
+  --brand-bg: #f8fafc;
+  --brand-surface: #ffffff;
+  --brand-text: #0f172a;
+  --brand-radius: 14px;
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* ============================================================================
+   THEME 2: PREMIUM DOCTOR (Deep Navy, Crisp White & Gold Accents)
+   ============================================================================ */
+.theme-PremiumDoctor {
+  --brand-primary: #0b162c;
+  --brand-primary-dark: #070f1f;
+  --brand-accent: #d4af37;
+  --brand-bg: #faf9f6;
+  --brand-surface: #ffffff;
+  --brand-text: #0b162c;
+  --brand-radius: 6px;
+  --font-heading: 'Playfair Display', Georgia, serif;
+}
+
+/* ============================================================================
+   THEME 3: HEALTHCARE CLINIC (Warm Emerald Green & Friendly Mint)
+   ============================================================================ */
+.theme-HealthcareClinic {
+  --brand-primary: #059669;
+  --brand-primary-dark: #047857;
+  --brand-accent: #d1fae5;
+  --brand-bg: #f0fdf4;
+  --brand-surface: #ffffff;
+  --brand-text: #064e3b;
+  --brand-radius: 22px;
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* ============================================================================
+   THEME 4: CORPORATE HOSPITAL (Enterprise Dark Slate-Blue & Crisp White)
+   ============================================================================ */
+.theme-CorporateHospital {
+  --brand-primary: #0f294a;
+  --brand-primary-dark: #091a31;
+  --brand-accent: #2563eb;
+  --brand-bg: #f1f5f9;
+  --brand-surface: #ffffff;
+  --brand-text: #0f172a;
+  --brand-radius: 8px;
+  --font-heading: 'Inter', sans-serif;
+}
+
+.btn-brand {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: #fff;
+  border-radius: calc(var(--brand-radius) / 2);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-brand:hover {
+  background-color: var(--brand-primary-dark);
+  border-color: var(--brand-primary-dark);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.btn-outline-brand {
+  color: var(--brand-primary);
+  border-color: var(--brand-primary);
+  border-radius: calc(var(--brand-radius) / 2);
+  font-weight: 600;
+}
+.btn-outline-brand:hover {
+  background-color: var(--brand-primary);
+  color: #fff;
+}
+
+.card-themed {
+  background: var(--brand-surface);
+  border-radius: var(--brand-radius);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-themed:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.text-brand { color: var(--brand-primary) !important; }
+.bg-brand { background-color: var(--brand-primary) !important; }
+.section-pad { padding: 4.5rem 0; }
+@media (max-width: 768px) {
+  .section-pad { padding: 2.75rem 0; }
+}
